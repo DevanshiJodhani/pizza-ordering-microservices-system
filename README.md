@@ -29,7 +29,7 @@ Each service is independently deployable and communicates through events, ensuri
 
 | Client UI                                   | Admin UI                                       |
 | ------------------------------------------- | ---------------------------------------------- |
-| ![Client UI](./images/client-home.png) | ![Admin UI](./images/admin-dashboard.png) |
+| ![Client UI](./images/client.png) | ![Admin UI](./images/admin.png) |
 
 ---
 
