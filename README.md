@@ -12,6 +12,23 @@ The system handles authentication, catalog management, order processing, payment
 
 ---
 
+## 📦 Repository Structure
+
+This repository acts as a **central documentation hub**.
+
+| Service              | Repository                                                            |
+| -------------------- | --------------------------------------------------------------------- |
+| Auth Service         | [https://github.com/DevanshiJodhani/mernspace-c-auth-service]         |
+| Catalog Service      | [https://github.com/DevanshiJodhani/mernspace-c-catalog-service]      |
+| Order Service        | [https://github.com/DevanshiJodhani/mernspace-c-order-service]        |
+| Notification Service | [https://github.com/DevanshiJodhani/mernspace-c-notification-service] |
+| WebSocket Service    | [https://github.com/DevanshiJodhani/mernspace-c-ws-service]           |
+| Client UI            | [https://github.com/DevanshiJodhani/mernspace-c-client-ui]            |
+| Admin UI             | [https://github.com/DevanshiJodhani/mernspace-c-admin-ui]             |
+| Kafka Broker         | [https://github.com/DevanshiJodhani/mernspace-c-kafka-broker]         |
+
+---
+
 ## 🚀 Overview
 
 This project demonstrates how modern backend systems are designed using:
@@ -120,23 +137,6 @@ Each service is independently deployable and communicates through events, ensuri
 
 - PostgreSQL
 - MongoDB
-
----
-
-## 📦 Repository Structure
-
-This repository acts as a **central documentation hub**.
-
-| Service              | Repository                                                            |
-| -------------------- | --------------------------------------------------------------------- |
-| Auth Service         | [https://github.com/DevanshiJodhani/mernspace-c-auth-service]         |
-| Catalog Service      | [https://github.com/DevanshiJodhani/mernspace-c-catalog-service]      |
-| Order Service        | [https://github.com/DevanshiJodhani/mernspace-c-order-service]        |
-| Notification Service | [https://github.com/DevanshiJodhani/mernspace-c-notification-service] |
-| WebSocket Service    | [https://github.com/DevanshiJodhani/mernspace-c-ws-service]           |
-| Client UI            | [https://github.com/DevanshiJodhani/mernspace-c-client-ui]            |
-| Admin UI             | [https://github.com/DevanshiJodhani/mernspace-c-admin-ui]             |
-| Kafka Broker         | [https://github.com/DevanshiJodhani/mernspace-c-kafka-broker]         |
 
 ---
 
